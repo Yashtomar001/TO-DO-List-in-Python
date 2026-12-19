@@ -27,7 +27,7 @@
 
 ---
 
-## 🚀 How to Run
+## How to Run
 
 ### Prerequisites
 * **Python 3.6+** installed on your system.
@@ -64,8 +64,7 @@ Project1/
 ├── tasks.json     # Auto-generated JSON file storing task data
 └── README.md      # Project documentation
 
-## 🔮 Future Roadmap
-
+## Future Roadmap
 - [ ] Add due dates and priority levels
 - [ ] Add color-coded terminal output
 - [ ] Export task lists to CSV or Markdown
