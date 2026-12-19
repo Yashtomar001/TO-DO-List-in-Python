@@ -60,9 +60,9 @@
 
 ##  Project Structure
 Project1/
-├── To-dolist.py   # Main CLI application and task logic
-├── tasks.json     # Auto-generated JSON file storing task data
-└── README.md      # Project documentation
+├── To-dolist.py 
+├── tasks.json     
+└── README.md     
 
 ## Future Roadmap
 - [ ] Add due dates and priority levels
